@@ -1,6 +1,6 @@
 # Silksong AutoFishing · 丝之歌自动钓鱼助手
 
-**2.0.2 Beta** · Windows Steam · BepInEx 5 · 中文界面 / Chinese UI
+**2.0.2** · Windows Steam · BepInEx 5 · 中文界面 / Chinese UI
 
 装备鱼竿，站在岸边按 **F8**。插件会抛竿、等鱼上钩、收线，再拾取本竿钓到的普通鱼。想知道还缺哪几种鱼，按 **F10**。
 
@@ -37,7 +37,7 @@ Install with a mod manager or install [BepInExPack for Silksong](https://thunder
 
 For local collection, choose **休闲** and enable **优先未收集鱼种** and **可选鱼种集齐后停止**. Leave **全地图候选池** and **忽略选鱼时的鱼饵要求** off.
 
-**Beta limits.** A Windows Steam test at Bay Town confirmed 30 ordinary fish pickups on build 27278562 with BepInEx 5.4.23.4. Fast bites can still take time. Global selection may unlock fish from other regions early. Back up your save before using it. Water, quest and special catch conditions still apply. Removing the DLL leaves saved catches intact.
+**Tested setup.** A Windows Steam test at Bay Town confirmed 30 ordinary fish pickups on build 27278562 with BepInEx 5.4.23.4. Fast bites can still take time. Global selection may unlock fish from other regions early. Back up your save before using it. Water, quest and special catch conditions still apply. Removing the DLL leaves saved catches intact.
 
 ## 排查与反馈 / Troubleshooting
 
