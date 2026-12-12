@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<defs>
+<radialGradient id="sea" cy="60%"><stop stop-color="#185264"/><stop offset="1" stop-color="#071126"/></radialGradient>
+<linearGradient id="fin" x2="0" y2="1"><stop stop-color="#fffce6"/><stop offset="1" stop-color="#71e6df"/></linearGradient>
+</defs>
+<rect width="256" height="256" rx="48" fill="url(#sea)"/>
+<circle cx="128" cy="128" r="109" stroke="#569eae" stroke-width="2" fill="none"/>
+<path d="M86 191C-5 143 62 35 139 49Q170 54 170 79" fill="none" stroke="#ff5365" stroke-width="8" stroke-linecap="round"/>
+<path fill="#ff5365" d="M61 169L103 193L58 202L76 188Z"/>
+<g transform="rotate(-28 128 135)">
+<path fill="url(#fin)" d="M86 136Q62 135 45 105Q42 127 53 140Q46 148 43 170Q76 163 88 142C123 187 197 174 222 133Q191 92 138 105L111 92L115 114Q98 121 86 136"/>
+<path fill="#0b2738" d="M174 104Q144 137 176 168Q133 138 174 104"/>
+<circle cx="189" cy="130" r="10" fill="#071126"/><circle cx="192" cy="127" r="3" fill="white"/>
+<path fill="#40afa8" d="M146 140Q120 138 104 151Q129 160 146 140"/>
+</g>
+<path d="M78 69l4 11 11 4-11 4-4 11-4-11-11-4 11-4zM181 178l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="#fff3cd"/>
+<circle cx="210" cy="66" r="6" fill="none" stroke="#abfcf2" stroke-width="3"/><circle cx="192" cy="42" r="3" fill="#abfcf2"/>
+</svg>

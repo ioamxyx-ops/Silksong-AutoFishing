@@ -1,0 +1,7 @@
+{
+  "name": "Silksong_AutoFishing",
+  "version_number": "2.0.2",
+  "website_url": "https://github.com/ioamxyx-ops/Silksong-AutoFishing",
+  "description": "Beta | Automatically cast, reel in and collect ordinary fish. Track missing species at your fishing spot. Chinese UI. 自动抛竿、收线、拾取普通鱼，查看当前钓点缺失鱼种。",
+  "dependencies": ["silksong_modding-BepInExPack_Silksong-1.0.3"]
+}
