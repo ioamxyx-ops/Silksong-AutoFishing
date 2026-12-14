@@ -50,6 +50,32 @@ class Verify {
   Eq(Call("OldDrop",true,true,true),true);
   Eq(Call("OldDrop",false,false,true),true);
   Eq(Call("OldDrop",false,false,false),false);
+  Eq(Call("QuotaMet",0,20),false);
+  Eq(Call("QuotaMet",3,2),false);
+  Eq(Call("QuotaMet",3,3),true);
+  Eq(Call("QuotaMet",3,4),true);
+  Eq(Call("NeedsPickup",0,false),false);
+  Eq(Call("NeedsPickup",1,false),true);
+  Eq(Call("NeedsPickup",0,true),true);
+  Eq(Call("CountsForGoal","","cod"),true);
+  Eq(Call("CountsForGoal","cod","cod"),true);
+  Eq(Call("CountsForGoal","cod","ray"),false);
+  Eq(Call("CountsForGoal","",""),false);
+  Eq(Call("DeferStop",true,false),true);
+  Eq(Call("DeferStop",true,true),false);
+  Eq(Call("DeferStop",false,false),false);
+  Eq(Call("TargetAllowed","Flip",true,false),true);
+  Eq(Call("TargetAllowed","Flip",false,true),false);
+  Eq(Call("TargetAllowed","Junk",false,false),false);
+  Eq(Call("TargetAllowed","Junk",false,true),true);
+  foreach(string b in new[]{"Boss","SnaggedItem","Item","Currency","NoReelbugs","Unknown"})
+    Eq(Call("TargetAllowed",b,true,true),false);
+  string[] pool={"ray","cod","cod"};
+  Eq(Call("TargetIndex","eel",pool,new[]{true,true,true}),-1);
+  Eq(Call("TargetIndex","cod",pool,new[]{true,false,false}),-2);
+  Eq(Call("TargetIndex","cod",pool,new[]{true,false,true}),2);
+  Eq(Call("TargetIndex","cod",pool,new[]{true,true,true}),1);
+  Eq(Call("TargetIndex","cod",new string[0],new bool[0]),-1);
   Console.WriteLine(n+" checks passed");
  }
 }
